@@ -27,6 +27,7 @@ Execute the C Program for the desired output.
 
 
 ## OUTPUT
+<img width="743" height="698" alt="6" src="https://github.com/user-attachments/assets/dba1e1be-2ace-46f1-ada8-84be439a76ef" />
 
 
 # RESULT:
